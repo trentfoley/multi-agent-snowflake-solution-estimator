@@ -29,16 +29,20 @@ The agents collaborate to deliver end-to-end solutions, from architectural desig
 1. **Clone the repository**:
    ```bash
    git clone <repository-url>
-   cd crewAI-multi-agent-demo
+   cd multi-agent-snowflake-solution-estimator
    ```
 
 2. **Install required Python packages**:
    ```bash
-   pip install crewai crewai-tools langchain_community
+   pip install -r requirements.txt
    ```
 
 3. **Set up environment variables**:
-   Create a `.env` file in the project root and add your Gemini API key:
+   Copy the `.env.example` file to `.env` and add your Gemini API key:
+   ```bash
+   cp .env.example .env
+   ```
+   Then edit `.env` and replace `your_gemini_api_key_here` with your actual key:
    ```
    GEMINI_API_KEY=your_gemini_api_key_here
    ```
@@ -92,10 +96,13 @@ The system is designed to work with any topic. Simply change the `topic` paramet
 ## Project Structure
 
 ```
-crewAI-multi-agent-demo/
+multi-agent-snowflake-solution-estimator/
 ├── readme.md                           # This file
 ├── snowflake-solution-estimator.ipynb  # Main Jupyter notebook
-└── .env                                # Environment variables (create this)
+├── requirements.txt                    # Python dependencies
+├── .env.example                        # Environment variable template
+├── .gitignore                          # Git ignore rules
+└── LICENSE                             # MIT License
 ```
 
 ## Dependencies
